@@ -21,13 +21,13 @@ The project was developed as an academic prototype for evaluating the feasibilit
 
 ### Mobile Application
 
-The mobile application is used to start the gait-analysis recording process.
+The Android mobile application is used to start the smartphone IMU recording once the desktop system is ready. During a walking trial, it collects accelerometer and gyroscope data and uploads the recorded sensor data to Firebase Firestore for later retrieval by the desktop application.
 
 <img src="Program_Example_Images/Mobile_App.jpg" alt="Mobile application screenshot" width="250">
 
 ### Desktop Application
 
-The desktop application is used to enter participant/session details, run the gait-analysis pipeline, and view previous results.
+The desktop application is used to start the webcam-based recording once the phone is ready. It processes the camera data, retrieves the smartphone IMU data from Firebase Firestore, generates gait metrics and user feedback, and can display previous measurement results, as shown below.
 
 ![Desktop application screenshot](Program_Example_Images/Desktop_App.png)
 
