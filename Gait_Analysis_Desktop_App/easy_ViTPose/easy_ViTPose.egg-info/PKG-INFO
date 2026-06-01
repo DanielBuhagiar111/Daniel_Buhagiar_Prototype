@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: easy_ViTPose
+Version: 1.1
+Home-page: https://github.com/JunkyByte/easy_ViTPose
+Author: JunkyByte
+Author-email: adriano.donninelli@hotmail.it
+License-File: LICENSE
+Dynamic: author
+Dynamic: author-email
+Dynamic: home-page
+Dynamic: license-file
