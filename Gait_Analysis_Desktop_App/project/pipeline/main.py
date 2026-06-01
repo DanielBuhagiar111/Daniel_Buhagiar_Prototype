@@ -1,6 +1,6 @@
 from __future__ import annotations
-# run with python -m project.pipeline.main
 # env\vitpose_env\Scripts\activate
+# run with python -m project.pipeline.main
 
 import os
 import json

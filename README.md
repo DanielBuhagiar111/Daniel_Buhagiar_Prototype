@@ -17,6 +17,20 @@ The desktop and mobile components communicate through Firebase Firestore. During
 
 The project was developed as an academic prototype for evaluating the feasibility of an accessible hybrid gait-analysis workflow.
 
+## Program Screenshots
+
+### Mobile Application
+
+The mobile application is used to start the gait-analysis recording process.
+
+![Mobile application screenshot](Program_Example_Images/Mobile_App.jpg)
+
+### Desktop Application
+
+The desktop application is used to enter participant/session details, run the gait-analysis pipeline, and view previous results.
+
+![Desktop application screenshot](Program_Example_Images/Desktop_App.png)
+
 ## Repository Structure
 
 ```text
