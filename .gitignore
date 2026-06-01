@@ -1,0 +1,152 @@
+# ============================================================
+# General system files
+# ============================================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+
+# ============================================================
+# IDE / Editor settings
+# ============================================================
+
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+out/
+
+
+# ============================================================
+# Python cache files
+# ============================================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+
+# ============================================================
+# Python virtual environments
+# ============================================================
+
+env/
+venv/
+.venv/
+analysis_env/
+vitpose_env/
+
+Gait_Analysis_Desktop_App/env/
+Gait_Analysis_Desktop_App/venv/
+Gait_Analysis_Desktop_App/.venv/
+
+
+# ============================================================
+# Firebase / Google credentials
+# ============================================================
+# Private credentials must not be committed to GitHub.
+
+serviceAccountKey.json
+*serviceAccountKey*.json
+firebase-adminsdk*.json
+
+Gait_Analysis_Desktop_App/serviceAccountKey.json
+Gait_Analysis_Mobile_App/app/google-services.json
+
+
+# ============================================================
+# Machine learning models / weights
+# ============================================================
+# Model files are too large for GitHub and should be downloaded separately.
+
+models/
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.weights
+
+Gait_Analysis_Desktop_App/models/
+
+
+# ============================================================
+# Participant/session data
+# ============================================================
+
+Gait_Analysis_Desktop_App/project/data/raw/
+Gait_Analysis_Desktop_App/project/data/processed/
+Gait_Analysis_Desktop_App/project/outputs/
+
+
+# ============================================================
+# Video files
+# ============================================================
+
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+
+# ============================================================
+# Data files that may contain participant/session data
+# ============================================================
+
+*.xlsx
+*.xls
+
+# ============================================================
+# Android / Gradle build files
+# ============================================================
+
+.gradle/
+build/
+*/build/
+
+local.properties
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+
+
+# ============================================================
+# Android build outputs
+# ============================================================
+
+*.apk
+*.aab
+*.ap_
+*.aar
+
+
+# ============================================================
+# Signing keys and certificates
+# ============================================================
+
+*.jks
+*.keystore
+*.pem
+*.p12
+*.key
+
+
+# ============================================================
+# Keep dependency files
+# ============================================================
+
+!requirements-analysis.txt
+!requirements-vitpose.txt
