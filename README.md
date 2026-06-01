@@ -23,7 +23,7 @@ The project was developed as an academic prototype for evaluating the feasibilit
 
 The mobile application is used to start the gait-analysis recording process.
 
-![Mobile application screenshot](Program_Example_Images/Mobile_App.jpg)
+<img src="Program_Example_Images/Mobile_App.jpg" alt="Mobile application screenshot" width="250">
 
 ### Desktop Application
 
