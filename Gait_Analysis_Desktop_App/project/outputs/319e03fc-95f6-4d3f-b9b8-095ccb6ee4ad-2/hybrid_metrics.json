@@ -1,0 +1,19 @@
+{
+  "step_length_m": 0.5773132628653269,
+  "step_length_m_conf": 0.24637329281460774,
+  "step_time_ms": 540.8,
+  "step_time_ms_conf": 0.35770886819809133,
+  "cadence_spm": 113.9344262295082,
+  "cadence_spm_conf": 0.30977560568311086,
+  "gait_speed_m_s": 1.2939848474980038,
+  "gait_speed_m_s_conf": 0.30520218684853406,
+  "stride_length_m": 1.3929162480544413,
+  "stride_length_m_conf": 0.5503298331738445,
+  "stride_time_ms": 1090.0,
+  "stride_time_ms_conf": 0.394778757081185,
+  "vgrf_peak_BW": 1.3437381030064242,
+  "vgrf_peak_BW_conf": 0.1966069695810194,
+  "guid": "319e03fc-95f6-4d3f-b9b8-095ccb6ee4ad-2",
+  "source": "hybrid",
+  "created_at_iso": "2026-03-14T09:54:39.591592+00:00"
+}

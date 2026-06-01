@@ -1,0 +1,21 @@
+{
+  "guid": "056c265e-7a9b-464b-804b-4ddecaa75287-1",
+  "source": "camera",
+  "created_at_iso": "2026-03-19T08:14:50.200444+00:00",
+  "step_length_m": 0.9132070008384303,
+  "step_length_conf": 0.16102491766882357,
+  "step_time_ms": 606.6,
+  "step_time_conf": 0.1698645134916303,
+  "cadence_spm": 124.21321312,
+  "cadence_conf": 0.21118264931700942,
+  "gait_speed_m_s": 1.50545169937097,
+  "gait_speed_conf": 0.16538566836290422,
+  "stride_length_m": 1.6275080419522334,
+  "stride_length_conf": 0.5221635857943314,
+  "stride_time_ms": 1091.75,
+  "stride_time_conf": 0.2813170656750057,
+  "vgrf_peak_BW": 1.3663894728833395,
+  "vgrf_conf": 0.16833475303034,
+  "step_count": 5,
+  "estimated_distance_m": 4.566035004192152
+}

@@ -80,16 +80,6 @@ models/
 
 Gait_Analysis_Desktop_App/models/
 
-
-# ============================================================
-# Participant/session data
-# ============================================================
-
-Gait_Analysis_Desktop_App/project/data/raw/
-Gait_Analysis_Desktop_App/project/data/processed/
-Gait_Analysis_Desktop_App/project/outputs/
-
-
 # ============================================================
 # Video files
 # ============================================================

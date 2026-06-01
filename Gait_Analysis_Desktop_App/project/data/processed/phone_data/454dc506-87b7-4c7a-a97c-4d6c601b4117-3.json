@@ -1,0 +1,13 @@
+{
+  "gait_sessions": {
+    "U7gw9a3NoiPc7BY1CH9m": {
+      "createdAt": "2026-03-13T11:56:55.238000+00:00",
+      "totalSamples": 0,
+      "phone_start_ns": 182738890264784,
+      "phone_start_wall_ms": 1773403012013,
+      "status": "recording",
+      "sampleRateHz": 100
+    }
+  },
+  "chunks": {}
+}

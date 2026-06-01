@@ -1,0 +1,12 @@
+{
+  "step_length_message": "Step length of 0.67 m is within the healthy adult reference range (0.55–0.85 m). Keep it up.",
+  "cadence_message": "Cadence of 119.4 steps/min is within the healthy adult reference range (95.00–120.00 steps/min). Keep it up.",
+  "gait_speed_message": "Gait speed of 1.30 m/s is within the healthy adult reference range (1.00–1.60 m/s). Keep it up.",
+  "stride_length_message": "Stride length of 1.28 m is slightly below the healthy adult reference range (1.35–1.65 m). Slightly increase stride length.",
+  "stride_time_message": "Stride time of 0.99 s is within the healthy adult reference range (0.98–1.14 s). Keep it up.",
+  "step_time_message": "Step time of 0.56 s is within the healthy adult reference range (0.49–0.57 s). Keep it up.",
+  "vgrf_peak_BW_message": "Estimated Peak vGRF (proxy) of 1.41 BW is slightly above the healthy adult reference range (1.10–1.35 BW). Aim for a softer foot strike.",
+  "guid": "aa4103a3-7d2e-464f-b9ab-4abec11d1c68-3",
+  "source": "feedback",
+  "created_at_iso": "2026-03-17T12:14:10.134409+00:00"
+}
